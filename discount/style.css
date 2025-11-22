@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 1.6;
+    background-color:white;
+    color: #333;
+}
+
+header h1 {
+    text-align: center;
+    padding: 20px;
+    background-color: #444;
+    color: white;
+}
+
+
+section {
+    padding: 20px;
+    background: white;
+    display: flex;         
+    flex-wrap: wrap;      
+    gap: 20px;           
+    justify-content: center;
+}
+.product-card {
+    background-color:rgb(163, 157, 145) ;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+.price {
+    
+    color: red;
+    font-weight: bold;
+}
+
+.discounted-price {
+    color: green;
+    font-weight: bold;
+    display: none;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
